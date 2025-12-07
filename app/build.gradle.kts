@@ -9,7 +9,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.medmon.wear"
+        applicationId = "com.medmon.mobile"
         minSdk = 30
         targetSdk = 36
         versionCode = 1
